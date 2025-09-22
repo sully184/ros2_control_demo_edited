@@ -1,0 +1,828 @@
+[0.000000] (-) TimerEvent: {}
+[0.000469] (ros2_control_demo_description) JobQueued: {'identifier': 'ros2_control_demo_description', 'dependencies': OrderedDict()}
+[0.000547] (ros2_control_demo_example_2) JobQueued: {'identifier': 'ros2_control_demo_example_2', 'dependencies': OrderedDict([('ros2_control_demo_description', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description')])}
+[0.000640] (ros2_control_demo_description) JobStarted: {'identifier': 'ros2_control_demo_description'}
+[0.097578] (-) TimerEvent: {}
+[0.198288] (-) TimerEvent: {}
+[0.299295] (-) TimerEvent: {}
+[0.400183] (-) TimerEvent: {}
+[0.432874] (ros2_control_demo_description) JobProgress: {'identifier': 'ros2_control_demo_description', 'progress': 'cmake'}
+[0.477233] (ros2_control_demo_description) JobProgress: {'identifier': 'ros2_control_demo_description', 'progress': 'build'}
+[0.482663] (ros2_control_demo_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description', '--', '-j4', '-l4'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.500595] (-) TimerEvent: {}
+[0.602136] (-) TimerEvent: {}
+[0.704053] (-) TimerEvent: {}
+[0.804850] (-) TimerEvent: {}
+[0.906292] (-) TimerEvent: {}
+[1.007427] (-) TimerEvent: {}
+[1.108193] (-) TimerEvent: {}
+[1.208869] (-) TimerEvent: {}
+[1.309608] (-) TimerEvent: {}
+[1.410724] (-) TimerEvent: {}
+[1.511506] (-) TimerEvent: {}
+[1.612460] (-) TimerEvent: {}
+[1.713061] (-) TimerEvent: {}
+[1.813699] (-) TimerEvent: {}
+[2.038255] (-) TimerEvent: {}
+[2.138887] (-) TimerEvent: {}
+[2.239510] (-) TimerEvent: {}
+[2.340409] (-) TimerEvent: {}
+[2.441022] (-) TimerEvent: {}
+[2.541600] (-) TimerEvent: {}
+[2.642455] (-) TimerEvent: {}
+[2.743524] (-) TimerEvent: {}
+[2.844486] (-) TimerEvent: {}
+[2.945076] (-) TimerEvent: {}
+[3.045706] (-) TimerEvent: {}
+[3.146360] (-) TimerEvent: {}
+[3.247151] (-) TimerEvent: {}
+[3.347761] (-) TimerEvent: {}
+[3.448520] (-) TimerEvent: {}
+[3.549572] (-) TimerEvent: {}
+[3.650788] (-) TimerEvent: {}
+[3.752026] (-) TimerEvent: {}
+[3.852896] (-) TimerEvent: {}
+[3.954146] (-) TimerEvent: {}
+[4.055230] (-) TimerEvent: {}
+[4.155795] (-) TimerEvent: {}
+[4.258661] (-) TimerEvent: {}
+[4.331449] (ros2_control_demo_description) CommandEnded: {'returncode': 0}
+[4.358889] (-) TimerEvent: {}
+[4.459614] (-) TimerEvent: {}
+[4.515348] (ros2_control_demo_description) JobProgress: {'identifier': 'ros2_control_demo_description', 'progress': 'install'}
+[4.559833] (-) TimerEvent: {}
+[4.570368] (ros2_control_demo_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[4.660085] (-) TimerEvent: {}
+[4.666167] (ros2_control_demo_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.717046] (ros2_control_demo_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[4.760620] (-) TimerEvent: {}
+[4.805618] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/urdf/rrbot.materials.xacro\n'}
+[4.807273] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/urdf/rrbot_description.urdf.xacro\n'}
+[4.819277] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/rviz/rrbot.rviz\n'}
+[4.853754] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/urdf/diffbot.materials.xacro\n'}
+[4.855745] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/urdf/diffbot_description.urdf.xacro\n'}
+[4.860993] (-) TimerEvent: {}
+[4.863368] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/rviz/diffbot.rviz\n'}
+[4.864528] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/rviz/diffbot_view.rviz\n'}
+[4.874018] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/urdf/carlikebot.materials.xacro\n'}
+[4.875799] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/urdf/carlikebot_description.urdf.xacro\n'}
+[4.883093] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/rviz/carlikebot.rviz\n'}
+[4.884687] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/rviz/carlikebot_view.rviz\n'}
+[4.903362] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r3bot/urdf/threedofbot_description.urdf.xacro\n'}
+[4.927083] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_0.stl\n'}
+[4.928554] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_1.stl\n'}
+[4.930836] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_2.stl\n'}
+[4.933806] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_3.stl\n'}
+[4.936663] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_4.stl\n'}
+[4.938028] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_5.stl\n'}
+[4.940892] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_6.stl\n'}
+[4.944108] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_0.dae\n'}
+[4.945483] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_1.dae\n'}
+[4.948274] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_2.dae\n'}
+[4.961225] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_3.dae\n'}
+[4.962078] (-) TimerEvent: {}
+[4.963423] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_4.dae\n'}
+[4.966406] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_5.dae\n'}
+[4.968157] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_6.dae\n'}
+[4.976059] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/srdf/r6bot.srdf\n'}
+[4.983801] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/urdf/inc/create_link.xacro\n'}
+[4.985350] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/urdf/r6bot_description.urdf.xacro\n'}
+[4.990865] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/rviz/view_robot.rviz\n'}
+[5.026825] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/package_run_dependencies/ros2_control_demo_description\n'}
+[5.062721] (-) TimerEvent: {}
+[5.069026] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/parent_prefix_path/ros2_control_demo_description\n'}
+[5.073344] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/ament_prefix_path.sh\n'}
+[5.075077] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/ament_prefix_path.dsv\n'}
+[5.079219] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/path.sh\n'}
+[5.083722] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/path.dsv\n'}
+[5.085752] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.bash\n'}
+[5.092501] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.sh\n'}
+[5.094103] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.zsh\n'}
+[5.098905] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.dsv\n'}
+[5.099773] (ros2_control_demo_description) StdoutLine: {'line': b'-- Symlinking: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.dsv\n'}
+[5.163131] (-) TimerEvent: {}
+[5.224936] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/packages/ros2_control_demo_description\n'}
+[5.232661] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/cmake/ros2_control_demo_descriptionConfig.cmake\n'}
+[5.234505] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/cmake/ros2_control_demo_descriptionConfig-version.cmake\n'}
+[5.236957] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.xml\n'}
+[5.263670] (-) TimerEvent: {}
+[5.301245] (ros2_control_demo_description) CommandEnded: {'returncode': 0}
+[5.366006] (-) TimerEvent: {}
+[5.468113] (-) TimerEvent: {}
+[5.569182] (-) TimerEvent: {}
+[5.627587] (ros2_control_demo_description) JobEnded: {'identifier': 'ros2_control_demo_description', 'rc': 0}
+[5.628944] (ros2_control_demo_example_2) JobStarted: {'identifier': 'ros2_control_demo_example_2'}
+[5.670103] (-) TimerEvent: {}
+[5.771974] (-) TimerEvent: {}
+[5.873188] (-) TimerEvent: {}
+[5.974499] (-) TimerEvent: {}
+[5.999103] (ros2_control_demo_example_2) JobProgress: {'identifier': 'ros2_control_demo_example_2', 'progress': 'cmake'}
+[6.038504] (ros2_control_demo_example_2) JobProgress: {'identifier': 'ros2_control_demo_example_2', 'progress': 'build'}
+[6.044060] (ros2_control_demo_example_2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2', '--', '-j4', '-l4'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[6.075616] (-) TimerEvent: {}
+[6.177159] (-) TimerEvent: {}
+[6.278498] (-) TimerEvent: {}
+[6.379527] (-) TimerEvent: {}
+[6.480157] (-) TimerEvent: {}
+[6.580956] (-) TimerEvent: {}
+[6.681550] (-) TimerEvent: {}
+[6.782340] (-) TimerEvent: {}
+[6.882989] (-) TimerEvent: {}
+[6.983618] (-) TimerEvent: {}
+[7.084318] (-) TimerEvent: {}
+[7.185478] (-) TimerEvent: {}
+[7.287121] (-) TimerEvent: {}
+[7.388119] (-) TimerEvent: {}
+[7.488843] (-) TimerEvent: {}
+[7.589695] (-) TimerEvent: {}
+[7.690564] (-) TimerEvent: {}
+[7.791381] (-) TimerEvent: {}
+[7.892133] (-) TimerEvent: {}
+[7.993012] (-) TimerEvent: {}
+[8.093811] (-) TimerEvent: {}
+[8.194719] (-) TimerEvent: {}
+[8.295792] (-) TimerEvent: {}
+[8.396555] (-) TimerEvent: {}
+[8.497285] (-) TimerEvent: {}
+[8.598114] (-) TimerEvent: {}
+[8.699449] (-) TimerEvent: {}
+[8.801041] (-) TimerEvent: {}
+[8.902924] (-) TimerEvent: {}
+[9.004203] (-) TimerEvent: {}
+[9.105648] (-) TimerEvent: {}
+[9.207092] (-) TimerEvent: {}
+[9.308798] (-) TimerEvent: {}
+[9.410529] (-) TimerEvent: {}
+[9.512289] (-) TimerEvent: {}
+[9.613167] (-) TimerEvent: {}
+[9.714126] (-) TimerEvent: {}
+[9.815917] (-) TimerEvent: {}
+[9.917838] (-) TimerEvent: {}
+[10.019642] (-) TimerEvent: {}
+[10.120830] (-) TimerEvent: {}
+[10.222020] (-) TimerEvent: {}
+[10.324492] (-) TimerEvent: {}
+[10.425770] (-) TimerEvent: {}
+[10.527209] (-) TimerEvent: {}
+[10.628401] (-) TimerEvent: {}
+[10.729386] (-) TimerEvent: {}
+[10.830027] (-) TimerEvent: {}
+[10.930856] (-) TimerEvent: {}
+[11.032143] (-) TimerEvent: {}
+[11.133329] (-) TimerEvent: {}
+[11.234558] (-) TimerEvent: {}
+[11.335907] (-) TimerEvent: {}
+[11.437403] (-) TimerEvent: {}
+[11.539003] (-) TimerEvent: {}
+[11.640517] (-) TimerEvent: {}
+[11.741922] (-) TimerEvent: {}
+[11.844246] (-) TimerEvent: {}
+[11.945538] (-) TimerEvent: {}
+[12.046917] (-) TimerEvent: {}
+[12.148316] (-) TimerEvent: {}
+[12.249529] (-) TimerEvent: {}
+[12.350934] (-) TimerEvent: {}
+[12.452345] (-) TimerEvent: {}
+[12.553498] (-) TimerEvent: {}
+[12.654990] (-) TimerEvent: {}
+[12.756147] (-) TimerEvent: {}
+[12.857788] (-) TimerEvent: {}
+[12.959133] (-) TimerEvent: {}
+[13.060212] (-) TimerEvent: {}
+[13.161380] (-) TimerEvent: {}
+[13.263130] (-) TimerEvent: {}
+[13.364562] (-) TimerEvent: {}
+[13.465791] (-) TimerEvent: {}
+[13.567422] (-) TimerEvent: {}
+[13.668618] (-) TimerEvent: {}
+[13.769774] (-) TimerEvent: {}
+[13.782587] (ros2_control_demo_example_2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_control_demo_example_2\x1b[0m\n'}
+[13.870651] (-) TimerEvent: {}
+[13.971898] (-) TimerEvent: {}
+[14.073253] (-) TimerEvent: {}
+[14.174989] (-) TimerEvent: {}
+[14.276555] (-) TimerEvent: {}
+[14.377916] (-) TimerEvent: {}
+[14.480134] (-) TimerEvent: {}
+[14.581265] (-) TimerEvent: {}
+[14.682477] (-) TimerEvent: {}
+[14.783631] (-) TimerEvent: {}
+[14.884778] (-) TimerEvent: {}
+[14.986493] (-) TimerEvent: {}
+[15.087611] (-) TimerEvent: {}
+[15.188780] (-) TimerEvent: {}
+[15.290519] (-) TimerEvent: {}
+[15.391663] (-) TimerEvent: {}
+[15.493312] (-) TimerEvent: {}
+[15.594908] (-) TimerEvent: {}
+[15.696072] (-) TimerEvent: {}
+[15.797561] (-) TimerEvent: {}
+[15.898932] (-) TimerEvent: {}
+[16.000013] (-) TimerEvent: {}
+[16.101339] (-) TimerEvent: {}
+[16.206551] (-) TimerEvent: {}
+[16.226963] (ros2_control_demo_example_2) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ros2_control_demo_example_2.dir/hardware/diffbot_system.cpp.o\x1b[0m\n'}
+[16.306798] (-) TimerEvent: {}
+[16.408725] (-) TimerEvent: {}
+[16.510445] (-) TimerEvent: {}
+[16.611810] (-) TimerEvent: {}
+[16.713253] (-) TimerEvent: {}
+[16.814693] (-) TimerEvent: {}
+[16.916052] (-) TimerEvent: {}
+[17.017929] (-) TimerEvent: {}
+[17.119911] (-) TimerEvent: {}
+[17.221115] (-) TimerEvent: {}
+[17.322516] (-) TimerEvent: {}
+[17.423602] (-) TimerEvent: {}
+[17.524799] (-) TimerEvent: {}
+[17.625895] (-) TimerEvent: {}
+[17.728433] (-) TimerEvent: {}
+[17.829599] (-) TimerEvent: {}
+[17.931130] (-) TimerEvent: {}
+[18.032215] (-) TimerEvent: {}
+[18.133547] (-) TimerEvent: {}
+[18.234861] (-) TimerEvent: {}
+[18.336108] (-) TimerEvent: {}
+[18.437357] (-) TimerEvent: {}
+[18.538655] (-) TimerEvent: {}
+[18.640023] (-) TimerEvent: {}
+[18.741117] (-) TimerEvent: {}
+[18.842019] (-) TimerEvent: {}
+[18.942876] (-) TimerEvent: {}
+[19.044018] (-) TimerEvent: {}
+[19.145066] (-) TimerEvent: {}
+[19.246317] (-) TimerEvent: {}
+[19.347712] (-) TimerEvent: {}
+[19.448914] (-) TimerEvent: {}
+[19.550393] (-) TimerEvent: {}
+[19.651663] (-) TimerEvent: {}
+[19.752895] (-) TimerEvent: {}
+[19.854099] (-) TimerEvent: {}
+[19.955788] (-) TimerEvent: {}
+[20.056932] (-) TimerEvent: {}
+[20.158297] (-) TimerEvent: {}
+[20.259244] (-) TimerEvent: {}
+[20.359948] (-) TimerEvent: {}
+[20.461127] (-) TimerEvent: {}
+[20.562358] (-) TimerEvent: {}
+[20.663386] (-) TimerEvent: {}
+[20.763955] (-) TimerEvent: {}
+[20.864562] (-) TimerEvent: {}
+[20.965484] (-) TimerEvent: {}
+[21.066837] (-) TimerEvent: {}
+[21.167804] (-) TimerEvent: {}
+[21.268555] (-) TimerEvent: {}
+[21.369550] (-) TimerEvent: {}
+[21.470812] (-) TimerEvent: {}
+[21.571810] (-) TimerEvent: {}
+[21.672909] (-) TimerEvent: {}
+[21.773763] (-) TimerEvent: {}
+[21.875036] (-) TimerEvent: {}
+[21.976178] (-) TimerEvent: {}
+[22.077500] (-) TimerEvent: {}
+[22.178986] (-) TimerEvent: {}
+[22.280474] (-) TimerEvent: {}
+[22.381890] (-) TimerEvent: {}
+[22.483287] (-) TimerEvent: {}
+[22.584214] (-) TimerEvent: {}
+[22.685206] (-) TimerEvent: {}
+[22.786265] (-) TimerEvent: {}
+[22.887210] (-) TimerEvent: {}
+[22.988035] (-) TimerEvent: {}
+[23.088608] (-) TimerEvent: {}
+[23.189552] (-) TimerEvent: {}
+[23.290646] (-) TimerEvent: {}
+[23.391750] (-) TimerEvent: {}
+[23.492739] (-) TimerEvent: {}
+[23.594790] (-) TimerEvent: {}
+[23.696054] (-) TimerEvent: {}
+[23.797185] (-) TimerEvent: {}
+[23.898149] (-) TimerEvent: {}
+[23.999164] (-) TimerEvent: {}
+[24.100210] (-) TimerEvent: {}
+[24.201444] (-) TimerEvent: {}
+[24.302549] (-) TimerEvent: {}
+[24.403332] (-) TimerEvent: {}
+[24.504737] (-) TimerEvent: {}
+[24.605874] (-) TimerEvent: {}
+[24.707161] (-) TimerEvent: {}
+[24.808048] (-) TimerEvent: {}
+[24.908845] (-) TimerEvent: {}
+[25.009826] (-) TimerEvent: {}
+[25.110968] (-) TimerEvent: {}
+[25.212134] (-) TimerEvent: {}
+[25.313148] (-) TimerEvent: {}
+[25.414083] (-) TimerEvent: {}
+[25.515131] (-) TimerEvent: {}
+[25.615882] (-) TimerEvent: {}
+[25.716535] (-) TimerEvent: {}
+[25.817792] (-) TimerEvent: {}
+[25.918548] (-) TimerEvent: {}
+[26.019284] (-) TimerEvent: {}
+[26.120185] (-) TimerEvent: {}
+[26.221124] (-) TimerEvent: {}
+[26.322135] (-) TimerEvent: {}
+[26.423790] (-) TimerEvent: {}
+[26.527302] (-) TimerEvent: {}
+[26.628399] (-) TimerEvent: {}
+[26.729311] (-) TimerEvent: {}
+[26.830132] (-) TimerEvent: {}
+[26.931659] (-) TimerEvent: {}
+[27.032793] (-) TimerEvent: {}
+[27.134376] (-) TimerEvent: {}
+[27.235552] (-) TimerEvent: {}
+[27.336704] (-) TimerEvent: {}
+[27.437877] (-) TimerEvent: {}
+[27.539055] (-) TimerEvent: {}
+[27.639872] (-) TimerEvent: {}
+[27.740484] (-) TimerEvent: {}
+[27.841635] (-) TimerEvent: {}
+[27.942591] (-) TimerEvent: {}
+[28.043768] (-) TimerEvent: {}
+[28.144933] (-) TimerEvent: {}
+[28.246502] (-) TimerEvent: {}
+[28.347668] (-) TimerEvent: {}
+[28.448403] (-) TimerEvent: {}
+[28.549024] (-) TimerEvent: {}
+[28.649798] (-) TimerEvent: {}
+[28.750512] (-) TimerEvent: {}
+[28.851086] (-) TimerEvent: {}
+[28.951642] (-) TimerEvent: {}
+[29.052272] (-) TimerEvent: {}
+[29.152960] (-) TimerEvent: {}
+[29.254421] (-) TimerEvent: {}
+[29.355470] (-) TimerEvent: {}
+[29.456870] (-) TimerEvent: {}
+[29.557607] (-) TimerEvent: {}
+[29.658294] (-) TimerEvent: {}
+[29.758900] (-) TimerEvent: {}
+[29.859632] (-) TimerEvent: {}
+[29.960589] (-) TimerEvent: {}
+[30.061227] (-) TimerEvent: {}
+[30.161849] (-) TimerEvent: {}
+[30.262661] (-) TimerEvent: {}
+[30.363389] (-) TimerEvent: {}
+[30.464187] (-) TimerEvent: {}
+[30.564981] (-) TimerEvent: {}
+[30.665723] (-) TimerEvent: {}
+[30.766346] (-) TimerEvent: {}
+[30.867014] (-) TimerEvent: {}
+[30.968305] (-) TimerEvent: {}
+[31.068965] (-) TimerEvent: {}
+[31.169835] (-) TimerEvent: {}
+[31.271299] (-) TimerEvent: {}
+[31.372303] (-) TimerEvent: {}
+[31.473377] (-) TimerEvent: {}
+[31.574287] (-) TimerEvent: {}
+[31.675424] (-) TimerEvent: {}
+[31.776613] (-) TimerEvent: {}
+[31.877724] (-) TimerEvent: {}
+[31.978557] (-) TimerEvent: {}
+[32.079463] (-) TimerEvent: {}
+[32.181160] (-) TimerEvent: {}
+[32.271442] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:33\x1b[m\x1b[K,\n'}
+[32.271892] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[32.272086] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kstd::string ArduinoComms::send_msg(const string&, bool)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[32.272320] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:64:63:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktimeout_ms\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ktimeout_ms_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[32.272507] (ros2_control_demo_example_2) StderrLine: {'line': b"   64 |                         serial_conn_.ReadLine(response, '\\n', \x1b[01;31m\x1b[Ktimeout_ms\x1b[m\x1b[K);\n"}
+[32.272689] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                                                               \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[32.272903] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                                                               \x1b[32m\x1b[Ktimeout_ms_\x1b[m\x1b[K\n'}
+[32.281392] (-) TimerEvent: {}
+[32.310644] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ArduinoComms::read_encoder_values(int&, int&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[32.311079] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:96:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kval_2\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kval_1\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[32.311266] (ros2_control_demo_example_2) StderrLine: {'line': b'   96 |                 \x1b[01;31m\x1b[Kval_2\x1b[m\x1b[K = std::atoi(token_2.c_str());\n'}
+[32.311444] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[32.311618] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[32m\x1b[Kval_1\x1b[m\x1b[K\n'}
+[32.329749] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:86:51:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kval2\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[32.330142] (ros2_control_demo_example_2) StderrLine: {'line': b'   86 |         void read_encoder_values(int &val_1, \x1b[01;35m\x1b[Kint &val2\x1b[m\x1b[K)\n'}
+[32.330418] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                                              \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[32.381567] (-) TimerEvent: {}
+[32.482177] (-) TimerEvent: {}
+[32.497852] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:34\x1b[m\x1b[K,\n'}
+[32.498267] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[32.498473] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/wheel.hpp:\x1b[m\x1b[K At global scope:\n'}
+[32.498654] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/wheel.hpp:36:2:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 after class definition\n'}
+[32.498871] (ros2_control_demo_example_2) StderrLine: {'line': b'   36 | }\n'}
+[32.499050] (ros2_control_demo_example_2) StderrLine: {'line': b'      |  \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[32.499227] (ros2_control_demo_example_2) StderrLine: {'line': b'      |  \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[32.527607] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[32.527980] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Clock::SharedPtr ros2_control_demo_example_2::DiffBotSystemHardware::get_clock() const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[32.528189] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:84:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclock_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kclock_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[32.528375] (ros2_control_demo_example_2) StderrLine: {'line': b'   84 |   rclcpp::Clock::SharedPtr get_clock() const { return \x1b[01;31m\x1b[Kclock_\x1b[m\x1b[K; }\n'}
+[32.528551] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[32.528724] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                                                       \x1b[32m\x1b[Kclock_t\x1b[m\x1b[K\n'}
+[32.582397] (-) TimerEvent: {}
+[32.682991] (-) TimerEvent: {}
+[32.783705] (-) TimerEvent: {}
+[32.884830] (-) TimerEvent: {}
+[32.985595] (-) TimerEvent: {}
+[33.086408] (-) TimerEvent: {}
+[33.187174] (-) TimerEvent: {}
+[33.287834] (-) TimerEvent: {}
+[33.388436] (-) TimerEvent: {}
+[33.489006] (-) TimerEvent: {}
+[33.589582] (-) TimerEvent: {}
+[33.690294] (-) TimerEvent: {}
+[33.791045] (-) TimerEvent: {}
+[33.891771] (-) TimerEvent: {}
+[33.992417] (-) TimerEvent: {}
+[34.093056] (-) TimerEvent: {}
+[34.193693] (-) TimerEvent: {}
+[34.294822] (-) TimerEvent: {}
+[34.395477] (-) TimerEvent: {}
+[34.496287] (-) TimerEvent: {}
+[34.596863] (-) TimerEvent: {}
+[34.697561] (-) TimerEvent: {}
+[34.798461] (-) TimerEvent: {}
+[34.899061] (-) TimerEvent: {}
+[34.999797] (-) TimerEvent: {}
+[35.100557] (-) TimerEvent: {}
+[35.201238] (-) TimerEvent: {}
+[35.301887] (-) TimerEvent: {}
+[35.402739] (-) TimerEvent: {}
+[35.503360] (-) TimerEvent: {}
+[35.603963] (-) TimerEvent: {}
+[35.704865] (-) TimerEvent: {}
+[35.805650] (-) TimerEvent: {}
+[35.906254] (-) TimerEvent: {}
+[36.006781] (-) TimerEvent: {}
+[36.107424] (-) TimerEvent: {}
+[36.208052] (-) TimerEvent: {}
+[36.308670] (-) TimerEvent: {}
+[36.409273] (-) TimerEvent: {}
+[36.509890] (-) TimerEvent: {}
+[36.610620] (-) TimerEvent: {}
+[36.711451] (-) TimerEvent: {}
+[36.812427] (-) TimerEvent: {}
+[36.913046] (-) TimerEvent: {}
+[37.014027] (-) TimerEvent: {}
+[37.114827] (-) TimerEvent: {}
+[37.215417] (-) TimerEvent: {}
+[37.316362] (-) TimerEvent: {}
+[37.417593] (-) TimerEvent: {}
+[37.518500] (-) TimerEvent: {}
+[37.619829] (-) TimerEvent: {}
+[37.721044] (-) TimerEvent: {}
+[37.821822] (-) TimerEvent: {}
+[37.923511] (-) TimerEvent: {}
+[38.024977] (-) TimerEvent: {}
+[38.126172] (-) TimerEvent: {}
+[38.226792] (-) TimerEvent: {}
+[38.327363] (-) TimerEvent: {}
+[38.428220] (-) TimerEvent: {}
+[38.529209] (-) TimerEvent: {}
+[38.630090] (-) TimerEvent: {}
+[38.730945] (-) TimerEvent: {}
+[38.832055] (-) TimerEvent: {}
+[38.935482] (-) TimerEvent: {}
+[39.036763] (-) TimerEvent: {}
+[39.137753] (-) TimerEvent: {}
+[39.238770] (-) TimerEvent: {}
+[39.339738] (-) TimerEvent: {}
+[39.440525] (-) TimerEvent: {}
+[39.541640] (-) TimerEvent: {}
+[39.643166] (-) TimerEvent: {}
+[39.744389] (-) TimerEvent: {}
+[39.845339] (-) TimerEvent: {}
+[39.945959] (-) TimerEvent: {}
+[40.046633] (-) TimerEvent: {}
+[40.147484] (-) TimerEvent: {}
+[40.287215] (-) TimerEvent: {}
+[40.388485] (-) TimerEvent: {}
+[40.489348] (-) TimerEvent: {}
+[40.590517] (-) TimerEvent: {}
+[40.692447] (-) TimerEvent: {}
+[40.794364] (-) TimerEvent: {}
+[40.895641] (-) TimerEvent: {}
+[40.996218] (-) TimerEvent: {}
+[41.096822] (-) TimerEvent: {}
+[41.197431] (-) TimerEvent: {}
+[41.298528] (-) TimerEvent: {}
+[41.399146] (-) TimerEvent: {}
+[41.499769] (-) TimerEvent: {}
+[41.578006] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn ros2_control_demo_example_2::DiffBotSystemHardware::on_init(const hardware_interface::HardwareInfo&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[41.578509] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:41:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Klogger_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[41.578752] (ros2_control_demo_example_2) StderrLine: {'line': b'   41 |   \x1b[01;31m\x1b[Klogger_\x1b[m\x1b[K = std::make_shared<rclcpp::Logger>(\n'}
+[41.578939] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[41.596730] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:43:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclock_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kclock_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[41.597119] (ros2_control_demo_example_2) StderrLine: {'line': b'   43 |   \x1b[01;31m\x1b[Kclock_\x1b[m\x1b[K = std::make_shared<rclcpp::Clock>(rclcpp::Clock());\n'}
+[41.597306] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[41.597487] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kclock_t\x1b[m\x1b[K\n'}
+[41.599913] (-) TimerEvent: {}
+[41.716571] (-) TimerEvent: {}
+[41.718000] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[41.718490] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[41.718804] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[41.719005] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[41.719201] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[41.719445] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[41.719720] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[41.720416] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[41.720647] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[41.720843] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[41.721054] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[41.721237] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:63:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[41.721422] (ros2_control_demo_example_2) StderrLine: {'line': b'   63 |         \x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Joint \'%s\' has %zu command interfaces found. 1 expected.",\n'}
+[41.721602] (ros2_control_demo_example_2) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.721784] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[41.721983] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[41.722307] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[41.722595] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[41.722991] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[41.723180] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[41.723367] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[41.723693] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[41.723919] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[41.724113] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[41.724372] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[41.724566] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[41.724758] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[41.724948] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[41.725182] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[41.725372] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[41.725642] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:62:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.725892] (ros2_control_demo_example_2) StderrLine: {'line': b'   62 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.726337] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.726603] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:62:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.727006] (ros2_control_demo_example_2) StderrLine: {'line': b'   62 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.727727] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.727996] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:62:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.728206] (ros2_control_demo_example_2) StderrLine: {'line': b'   62 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.728388] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.728570] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:71:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[41.728755] (ros2_control_demo_example_2) StderrLine: {'line': b'   71 |         \x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Joint \'%s\' have %s command interfaces found. \'%s\' expected.",\n'}
+[41.728934] (ros2_control_demo_example_2) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.729144] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[41.729322] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[41.729497] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[41.729695] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[41.729895] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[41.730072] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[41.730286] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[41.730459] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[41.730635] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[41.730916] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[41.731119] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[41.731298] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[41.731473] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[41.731651] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[41.731834] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[41.732009] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[41.732184] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:70:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.732359] (ros2_control_demo_example_2) StderrLine: {'line': b'   70 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.732557] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.732732] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:70:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.732955] (ros2_control_demo_example_2) StderrLine: {'line': b'   70 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.733130] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.733322] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:70:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.733499] (ros2_control_demo_example_2) StderrLine: {'line': b'   70 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.733675] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.733851] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:80:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[41.734072] (ros2_control_demo_example_2) StderrLine: {'line': b'   80 |         \x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Joint \'%s\' has %zu state interface. 2 expected.", joint.name.c_str(),\n'}
+[41.734349] (ros2_control_demo_example_2) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.734551] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[41.734744] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[41.734923] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[41.735108] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[41.735285] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[41.735461] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[41.735665] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[41.735842] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[41.736074] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[41.736254] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[41.736432] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[41.736608] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[41.736787] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[41.736962] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[41.737139] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[41.737315] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[41.737494] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:79:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.737675] (ros2_control_demo_example_2) StderrLine: {'line': b'   79 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.738172] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.738508] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:79:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.738729] (ros2_control_demo_example_2) StderrLine: {'line': b'   79 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.738908] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.739129] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:79:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.739313] (ros2_control_demo_example_2) StderrLine: {'line': b'   79 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.739589] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.739781] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:88:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[41.739976] (ros2_control_demo_example_2) StderrLine: {'line': b'   88 |         \x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Joint \'%s\' have \'%s\' as first state interface. \'%s\' expected.",\n'}
+[41.740164] (ros2_control_demo_example_2) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.740347] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[41.740560] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[41.740743] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[41.740985] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[41.741172] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[41.741352] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[41.741693] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[41.741967] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[41.742349] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[41.742814] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[41.743067] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[41.743258] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[41.743447] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[41.743638] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[41.743827] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[41.744098] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[41.744287] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:87:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.744469] (ros2_control_demo_example_2) StderrLine: {'line': b'   87 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.744686] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.816983] (-) TimerEvent: {}
+[41.917900] (-) TimerEvent: {}
+[41.980540] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:87:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.981081] (ros2_control_demo_example_2) StderrLine: {'line': b'   87 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.981267] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.981443] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:87:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.981635] (ros2_control_demo_example_2) StderrLine: {'line': b'   87 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.981810] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.984915] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:97:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[41.985296] (ros2_control_demo_example_2) StderrLine: {'line': b'   97 |         \x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Joint \'%s\' have \'%s\' as second state interface. \'%s\' expected.",\n'}
+[41.985478] (ros2_control_demo_example_2) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.985654] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[41.985831] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[41.986029] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[41.986277] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[41.986495] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[41.986669] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[41.986843] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[41.987016] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[41.987188] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[41.987380] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[41.987553] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[41.987735] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[41.987909] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[41.988081] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[41.988254] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[41.988457] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[41.988631] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:96:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.988805] (ros2_control_demo_example_2) StderrLine: {'line': b'   96 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.988978] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.989151] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:96:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.989327] (ros2_control_demo_example_2) StderrLine: {'line': b'   96 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.989555] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[41.989727] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:96:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[41.989918] (ros2_control_demo_example_2) StderrLine: {'line': b'   96 |       \x1b[01;31m\x1b[KRCLCPP_FATAL\x1b[m\x1b[K(\n'}
+[41.990091] (ros2_control_demo_example_2) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.007459] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn ros2_control_demo_example_2::DiffBotSystemHardware::on_activate(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[42.007828] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[42.008012] (ros2_control_demo_example_2) StderrLine: {'line': b'  142 |   RCLCPP_INFO(\x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Activating ...please wait...");\n'}
+[42.008187] (ros2_control_demo_example_2) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.008361] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[42.008555] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[42.008727] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[42.008901] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[42.009248] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[42.009434] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[42.009627] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[42.009825] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[42.010018] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[42.010595] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[42.010792] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[42.010972] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[42.011205] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[42.011382] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[42.011554] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[42.011725] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[42.011896] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.012096] (ros2_control_demo_example_2) StderrLine: {'line': b'  142 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Activating ...please wait...");\n'}
+[42.012286] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.012458] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.012631] (ros2_control_demo_example_2) StderrLine: {'line': b'  142 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Activating ...please wait...");\n'}
+[42.012806] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.012978] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.013164] (ros2_control_demo_example_2) StderrLine: {'line': b'  142 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Activating ...please wait...");\n'}
+[42.013337] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.013513] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[42.013795] (ros2_control_demo_example_2) StderrLine: {'line': b'  145 |   RCLCPP_INFO(\x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Successfully activated!");\n'}
+[42.014131] (ros2_control_demo_example_2) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.014505] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[42.014962] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[42.015363] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[42.015652] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[42.015921] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[42.016457] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[42.016635] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[42.016810] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[42.017112] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[42.017294] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[42.017471] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[42.017647] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[42.017896] (-) TimerEvent: {}
+[42.018439] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[42.018672] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[42.018853] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[42.019030] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[42.019208] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.019587] (ros2_control_demo_example_2) StderrLine: {'line': b'  145 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Successfully activated!");\n'}
+[42.019766] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.019979] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.020167] (ros2_control_demo_example_2) StderrLine: {'line': b'  145 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Successfully activated!");\n'}
+[42.020394] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.020641] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.020908] (ros2_control_demo_example_2) StderrLine: {'line': b'  145 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Successfully activated!");\n'}
+[42.021156] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.021365] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn ros2_control_demo_example_2::DiffBotSystemHardware::on_deactivate(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[42.021555] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[42.021763] (ros2_control_demo_example_2) StderrLine: {'line': b'  154 |   RCLCPP_INFO(\x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Deactivating ...please wait...");\n'}
+[42.021964] (ros2_control_demo_example_2) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.022141] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[42.022568] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[42.022811] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[42.023003] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[42.023188] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[42.023373] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[42.023551] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[42.023759] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[42.023935] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[42.024136] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[42.024532] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[42.024890] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[42.025068] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[42.025245] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[42.025420] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[42.025595] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[42.025768] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.025988] (ros2_control_demo_example_2) StderrLine: {'line': b'  154 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Deactivating ...please wait...");\n'}
+[42.026164] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.026407] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.026588] (ros2_control_demo_example_2) StderrLine: {'line': b'  154 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Deactivating ...please wait...");\n'}
+[42.026763] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.026935] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.027108] (ros2_control_demo_example_2) StderrLine: {'line': b'  154 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Deactivating ...please wait...");\n'}
+[42.027281] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.027455] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_logger\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[42.027634] (ros2_control_demo_example_2) StderrLine: {'line': b'  157 |   RCLCPP_INFO(\x1b[01;31m\x1b[Kget_logger\x1b[m\x1b[K(), "Successfully deactivated!");\n'}
+[42.027984] (ros2_control_demo_example_2) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.028164] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28\x1b[m\x1b[K,\n'}
+[42.028359] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15\x1b[m\x1b[K:\n'}
+[42.028536] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[42.028723] (ros2_control_demo_example_2) StderrLine: {'line': b'  106 |   friend Logger \x1b[01;36m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(const std::string & name);\n'}
+[42.028901] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[42.029077] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[42.029255] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[42.029496] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[42.029675] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[42.029852] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[42.030053] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[42.030676] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[42.030903] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[42.031086] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[42.031259] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[42.031500] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28\x1b[m\x1b[K:\n'}
+[42.031677] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.031851] (ros2_control_demo_example_2) StderrLine: {'line': b'  157 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Successfully deactivated!");\n'}
+[42.032023] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.032194] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.032366] (ros2_control_demo_example_2) StderrLine: {'line': b'  157 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Successfully deactivated!");\n'}
+[42.032619] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.032796] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[42.032971] (ros2_control_demo_example_2) StderrLine: {'line': b'  157 |   \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(get_logger(), "Successfully deactivated!");\n'}
+[42.033168] (ros2_control_demo_example_2) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.033338] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::return_type ros2_control_demo_example_2::DiffBotSystemHardware::read(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[42.033539] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:173:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kconflicting declaration \xe2\x80\x98\x1b[01m\x1b[Kfloat pos_prev\x1b[m\x1b[K\xe2\x80\x99\n'}
+[42.033712] (ros2_control_demo_example_2) StderrLine: {'line': b'  173 |   float \x1b[01;31m\x1b[Kpos_prev\x1b[m\x1b[K = wheel_r_.pos;\n'}
+[42.033905] (ros2_control_demo_example_2) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[42.034077] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:169:10:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration as \xe2\x80\x98\x1b[01m\x1b[Kdouble pos_prev\x1b[m\x1b[K\xe2\x80\x99\n'}
+[42.034313] (ros2_control_demo_example_2) StderrLine: {'line': b'  169 |   double \x1b[01;36m\x1b[Kpos_prev\x1b[m\x1b[K = wheel_l_.pos;\n'}
+[42.034495] (ros2_control_demo_example_2) StderrLine: {'line': b'      |          \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[42.118137] (-) TimerEvent: {}
+[42.130526] (ros2_control_demo_example_2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:56\x1b[m\x1b[K,\n'}
+[42.130947] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40\x1b[m\x1b[K,\n'}
+[42.131140] (ros2_control_demo_example_2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:191\x1b[m\x1b[K:\n'}
+[42.131321] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[42.131497] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:192:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 at end of input\n'}
+[42.131707] (ros2_control_demo_example_2) StderrLine: {'line': b'  192 | \x1b[01;31m\x1b[KPLUGINLIB_EXPORT_CLASS\x1b[m\x1b[K(\n'}
+[42.131925] (ros2_control_demo_example_2) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[42.132106] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:31:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99\n'}
+[42.132314] (ros2_control_demo_example_2) StderrLine: {'line': b'   31 | \x1b[01;36m\x1b[K{\x1b[m\x1b[K\n'}
+[42.132493] (ros2_control_demo_example_2) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[42.218356] (-) TimerEvent: {}
+[42.319272] (-) TimerEvent: {}
+[42.420060] (-) TimerEvent: {}
+[42.521001] (-) TimerEvent: {}
+[42.622090] (-) TimerEvent: {}
+[42.723954] (-) TimerEvent: {}
+[42.824857] (-) TimerEvent: {}
+[42.925704] (-) TimerEvent: {}
+[43.026511] (-) TimerEvent: {}
+[43.127224] (-) TimerEvent: {}
+[43.227766] (-) TimerEvent: {}
+[43.328351] (-) TimerEvent: {}
+[43.429120] (-) TimerEvent: {}
+[43.530069] (-) TimerEvent: {}
+[43.630762] (-) TimerEvent: {}
+[43.731341] (-) TimerEvent: {}
+[43.831948] (-) TimerEvent: {}
+[43.932858] (-) TimerEvent: {}
+[44.033474] (-) TimerEvent: {}
+[44.134405] (-) TimerEvent: {}
+[44.188213] (ros2_control_demo_example_2) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ros2_control_demo_example_2.dir/build.make:76: CMakeFiles/ros2_control_demo_example_2.dir/hardware/diffbot_system.cpp.o] Error 1\n'}
+[44.188895] (ros2_control_demo_example_2) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ros2_control_demo_example_2.dir/all] Error 2\n'}
+[44.189593] (ros2_control_demo_example_2) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[44.194545] (ros2_control_demo_example_2) CommandEnded: {'returncode': 2}
+[44.234646] (-) TimerEvent: {}
+[44.335518] (-) TimerEvent: {}
+[44.437023] (-) TimerEvent: {}
+[44.522661] (ros2_control_demo_example_2) JobEnded: {'identifier': 'ros2_control_demo_example_2', 'rc': 2}
+[44.538595] (-) TimerEvent: {}
+[44.538979] (-) EventReactorShutdown: {}

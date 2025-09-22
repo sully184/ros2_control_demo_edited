@@ -1,0 +1,5 @@
+-- Found ros2_control_cmake: 0.2.1 (/opt/ros/humble/share/ros2_control_cmake/cmake)
+-- Compiler warnings enabled for GNU
+-- Detected GCC Version: 11.4.0 (Major: 11, Minor: 4)
+-- Configuring incomplete, errors occurred!
+See also "/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2/CMakeFiles/CMakeOutput.log".

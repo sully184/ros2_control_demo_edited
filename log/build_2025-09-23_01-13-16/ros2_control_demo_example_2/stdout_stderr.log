@@ -1,0 +1,323 @@
+[35m[1mConsolidate compiler generated dependencies of target ros2_control_demo_example_2[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ros2_control_demo_example_2.dir/hardware/diffbot_system.cpp.o[0m
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:33[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:[m[K In member function ‘[01m[Kstd::string ArduinoComms::send_msg(const string&, bool)[m[K’:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:64:63:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimeout_ms[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimeout_ms_[m[K’?
+   64 |                         serial_conn_.ReadLine(response, '\n', [01;31m[Ktimeout_ms[m[K);
+      |                                                               [01;31m[K^~~~~~~~~~[m[K
+      |                                                               [32m[Ktimeout_ms_[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:[m[K In member function ‘[01m[Kvoid ArduinoComms::read_encoder_values(int&, int&)[m[K’:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:96:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kval_2[m[K’ was not declared in this scope; did you mean ‘[01m[Kval_1[m[K’?
+   96 |                 [01;31m[Kval_2[m[K = std::atoi(token_2.c_str());
+      |                 [01;31m[K^~~~~[m[K
+      |                 [32m[Kval_1[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/arduino_comms.hpp:86:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kval2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   86 |         void read_encoder_values(int &val_1, [01;35m[Kint &val2[m[K)
+      |                                              [01;35m[K~~~~~^~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:34[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/wheel.hpp:[m[K At global scope:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/wheel.hpp:36:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+   36 | }
+      |  [01;31m[K^[m[K
+      |  [32m[K;[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:[m[K In member function ‘[01m[Krclcpp::Clock::SharedPtr ros2_control_demo_example_2::DiffBotSystemHardware::get_clock() const[m[K’:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:84:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kclock_[m[K’ was not declared in this scope; did you mean ‘[01m[Kclock_t[m[K’?
+   84 |   rclcpp::Clock::SharedPtr get_clock() const { return [01;31m[Kclock_[m[K; }
+      |                                                       [01;31m[K^~~~~~[m[K
+      |                                                       [32m[Kclock_t[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn ros2_control_demo_example_2::DiffBotSystemHardware::on_init(const hardware_interface::HardwareInfo&)[m[K’:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:41:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klogger_[m[K’ was not declared in this scope
+   41 |   [01;31m[Klogger_[m[K = std::make_shared<rclcpp::Logger>(
+      |   [01;31m[K^~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:43:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kclock_[m[K’ was not declared in this scope; did you mean ‘[01m[Kclock_t[m[K’?
+   43 |   [01;31m[Kclock_[m[K = std::make_shared<rclcpp::Clock>(rclcpp::Clock());
+      |   [01;31m[K^~~~~~[m[K
+      |   [32m[Kclock_t[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:63:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+   63 |         [01;31m[Kget_logger[m[K(), "Joint '%s' has %zu command interfaces found. 1 expected.",
+      |         [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:62:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   62 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:62:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   62 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:62:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   62 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:71:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+   71 |         [01;31m[Kget_logger[m[K(), "Joint '%s' have %s command interfaces found. '%s' expected.",
+      |         [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:70:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   70 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:70:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   70 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:70:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   70 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:80:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+   80 |         [01;31m[Kget_logger[m[K(), "Joint '%s' has %zu state interface. 2 expected.", joint.name.c_str(),
+      |         [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:79:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   79 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:79:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   79 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:79:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   79 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:88:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+   88 |         [01;31m[Kget_logger[m[K(), "Joint '%s' have '%s' as first state interface. '%s' expected.",
+      |         [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:87:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   87 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:87:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   87 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:87:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   87 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:97:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+   97 |         [01;31m[Kget_logger[m[K(), "Joint '%s' have '%s' as second state interface. '%s' expected.",
+      |         [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:96:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   96 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:96:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   96 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:96:7:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   96 |       [01;31m[KRCLCPP_FATAL[m[K(
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn ros2_control_demo_example_2::DiffBotSystemHardware::on_activate(const rclcpp_lifecycle::State&)[m[K’:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+  142 |   RCLCPP_INFO([01;31m[Kget_logger[m[K(), "Activating ...please wait...");
+      |               [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  142 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Activating ...please wait...");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  142 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Activating ...please wait...");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:142:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  142 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Activating ...please wait...");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+  145 |   RCLCPP_INFO([01;31m[Kget_logger[m[K(), "Successfully activated!");
+      |               [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  145 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Successfully activated!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  145 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Successfully activated!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:145:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  145 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Successfully activated!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn ros2_control_demo_example_2::DiffBotSystemHardware::on_deactivate(const rclcpp_lifecycle::State&)[m[K’:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+  154 |   RCLCPP_INFO([01;31m[Kget_logger[m[K(), "Deactivating ...please wait...");
+      |               [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  154 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Deactivating ...please wait...");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  154 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Deactivating ...please wait...");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:154:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  154 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Deactivating ...please wait...");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_logger[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::get_logger[m[K’?
+  157 |   RCLCPP_INFO([01;31m[Kget_logger[m[K(), "Successfully deactivated!");
+      |               [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/include/ros2_control_demo_example_2/diffbot_system.hpp:28[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:15[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/logger.hpp:106:17:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::get_logger[m[K’ declared here
+  106 |   friend Logger [01;36m[Krclcpp[m[K::get_logger(const std::string & name);
+      |                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:28[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  157 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Successfully deactivated!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  157 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Successfully deactivated!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:157:3:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  157 |   [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Successfully deactivated!");
+      |   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type ros2_control_demo_example_2::DiffBotSystemHardware::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:173:9:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kfloat pos_prev[m[K’
+  173 |   float [01;31m[Kpos_prev[m[K = wheel_r_.pos;
+      |         [01;31m[K^~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:169:10:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Kdouble pos_prev[m[K’
+  169 |   double [01;36m[Kpos_prev[m[K = wheel_l_.pos;
+      |          [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:56[m[K,
+                 from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+                 from [01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:191[m[K:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:[m[K At global scope:
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:192:1:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  192 | [01;31m[KPLUGINLIB_EXPORT_CLASS[m[K(
+      | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:31:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   31 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/ros2_control_demo_example_2.dir/build.make:76: CMakeFiles/ros2_control_demo_example_2.dir/hardware/diffbot_system.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ros2_control_demo_example_2.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

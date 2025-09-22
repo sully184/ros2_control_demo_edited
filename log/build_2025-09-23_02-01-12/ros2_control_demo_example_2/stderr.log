@@ -1,0 +1,6 @@
+[01m[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:29:19:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K([m[K’ token
+   29 | rclcpp::get_logger[01;31m[K([m[K"DiffBotSystemHardware")
+      |                   [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/ros2_control_demo_example_2.dir/build.make:76: CMakeFiles/ros2_control_demo_example_2.dir/hardware/diffbot_system.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ros2_control_demo_example_2.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

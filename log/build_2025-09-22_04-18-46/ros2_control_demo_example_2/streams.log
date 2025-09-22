@@ -1,0 +1,22 @@
+[0.232s] Invoking command in '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/test_ros2_ws/src/example_2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/daemon888/test_ros2_ws/install/ros2_control_demo_example_2
+[1.573s] -- Found ros2_control_cmake: 0.2.1 (/opt/ros/humble/share/ros2_control_cmake/cmake)
+[1.575s] -- Compiler warnings enabled for GNU
+[1.576s] -- Detected GCC Version: 11.4.0 (Major: 11, Minor: 4)
+[10.821s] [33mCMake Warning at CMakeLists.txt:17 (find_package):
+[10.822s]   Could not find a configuration file for package "controller_manager" that
+[10.823s]   is compatible with requested version "4.0.0".
+[10.825s] 
+[10.826s]   The following configuration files were considered but not accepted:
+[10.827s] 
+[10.827s]     /opt/ros/humble/share/controller_manager/cmake/controller_managerConfig.cmake, version: 2.51.0
+[10.828s] 
+[10.829s] 
+[10.830s] [0m
+[10.830s] [31mCMake Error at CMakeLists.txt:20 (message):
+[10.831s]   ros2_control version 4.0.0 or higher is required.  Are you using the
+[10.831s]   correct branch of the ros2_control_demos repository?
+[10.832s] 
+[10.833s] [0m
+[10.833s] -- Configuring incomplete, errors occurred!
+[10.834s] See also "/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2/CMakeFiles/CMakeOutput.log".
+[10.937s] Invoked command in '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/test_ros2_ws/src/example_2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/daemon888/test_ros2_ws/install/ros2_control_demo_example_2

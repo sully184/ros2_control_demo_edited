@@ -1,0 +1,27 @@
+[0.394s] Invoking command in '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/test_ros2_ws/src/example_2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/daemon888/test_ros2_ws/install/ros2_control_demo_example_2
+[9.852s] -- The CXX compiler identification is GNU 11.4.0
+[11.473s] -- Detecting CXX compiler ABI info
+[12.710s] -- Detecting CXX compiler ABI info - done
+[12.726s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[12.747s] -- Detecting CXX compile features
+[12.797s] -- Detecting CXX compile features - done
+[74.279s] [31mCMake Error at CMakeLists.txt:4 (find_package):
+[74.292s]   By not providing "Findros2_control_cmake.cmake" in CMAKE_MODULE_PATH this
+[74.292s]   project has asked CMake to find a package configuration file provided by
+[74.293s]   "ros2_control_cmake", but CMake did not find one.
+[74.294s] 
+[74.294s]   Could not find a package configuration file provided by
+[74.295s]   "ros2_control_cmake" with any of the following names:
+[74.296s] 
+[74.297s]     ros2_control_cmakeConfig.cmake
+[74.297s]     ros2_control_cmake-config.cmake
+[74.298s] 
+[74.298s]   Add the installation prefix of "ros2_control_cmake" to CMAKE_PREFIX_PATH or
+[74.299s]   set "ros2_control_cmake_DIR" to a directory containing one of the above
+[74.300s]   files.  If "ros2_control_cmake" provides a separate development package or
+[74.300s]   SDK, be sure it has been installed.
+[74.301s] 
+[74.302s] [0m
+[74.306s] -- Configuring incomplete, errors occurred!
+[74.307s] See also "/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2/CMakeFiles/CMakeOutput.log".
+[74.698s] Invoked command in '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/test_ros2_ws/src/example_2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/daemon888/test_ros2_ws/install/ros2_control_demo_example_2

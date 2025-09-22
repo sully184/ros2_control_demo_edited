@@ -1,0 +1,574 @@
+[0.000000] (-) TimerEvent: {}
+[0.000474] (ros2_control_demo_description) JobQueued: {'identifier': 'ros2_control_demo_description', 'dependencies': OrderedDict()}
+[0.000698] (ros2_control_demo_example_2) JobQueued: {'identifier': 'ros2_control_demo_example_2', 'dependencies': OrderedDict([('ros2_control_demo_description', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description')])}
+[0.000798] (ros2_control_demo_description) JobStarted: {'identifier': 'ros2_control_demo_description'}
+[0.098091] (-) TimerEvent: {}
+[0.198663] (-) TimerEvent: {}
+[0.239244] (ros2_control_demo_description) JobProgress: {'identifier': 'ros2_control_demo_description', 'progress': 'cmake'}
+[0.256333] (ros2_control_demo_description) Command: {'cmd': ['/usr/bin/cmake', '/home/daemon888/test_ros2_ws/src/ros2_control_demo_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/daemon888/test_ros2_ws/install/ros2_control_demo_description'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.305006] (-) TimerEvent: {}
+[0.405790] (-) TimerEvent: {}
+[0.507001] (-) TimerEvent: {}
+[0.608342] (-) TimerEvent: {}
+[0.709307] (-) TimerEvent: {}
+[0.810105] (-) TimerEvent: {}
+[0.910885] (-) TimerEvent: {}
+[1.012393] (-) TimerEvent: {}
+[1.113581] (-) TimerEvent: {}
+[1.214808] (-) TimerEvent: {}
+[1.316080] (-) TimerEvent: {}
+[1.416970] (-) TimerEvent: {}
+[1.518602] (-) TimerEvent: {}
+[1.619270] (-) TimerEvent: {}
+[1.719884] (-) TimerEvent: {}
+[1.820726] (-) TimerEvent: {}
+[1.921840] (-) TimerEvent: {}
+[2.024551] (-) TimerEvent: {}
+[2.125730] (-) TimerEvent: {}
+[2.226653] (-) TimerEvent: {}
+[2.327438] (-) TimerEvent: {}
+[2.428643] (-) TimerEvent: {}
+[2.529895] (-) TimerEvent: {}
+[2.630515] (-) TimerEvent: {}
+[2.731328] (-) TimerEvent: {}
+[2.832617] (-) TimerEvent: {}
+[2.933118] (-) TimerEvent: {}
+[3.034159] (-) TimerEvent: {}
+[3.134978] (-) TimerEvent: {}
+[3.235969] (-) TimerEvent: {}
+[3.315518] (ros2_control_demo_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[3.336351] (-) TimerEvent: {}
+[3.436914] (-) TimerEvent: {}
+[3.537521] (-) TimerEvent: {}
+[3.638116] (-) TimerEvent: {}
+[3.738708] (-) TimerEvent: {}
+[3.839375] (-) TimerEvent: {}
+[3.939999] (-) TimerEvent: {}
+[4.040627] (-) TimerEvent: {}
+[4.141197] (-) TimerEvent: {}
+[4.241794] (-) TimerEvent: {}
+[4.342412] (-) TimerEvent: {}
+[4.443188] (-) TimerEvent: {}
+[4.544446] (-) TimerEvent: {}
+[4.645929] (-) TimerEvent: {}
+[4.746607] (-) TimerEvent: {}
+[4.847226] (-) TimerEvent: {}
+[4.948037] (-) TimerEvent: {}
+[5.049485] (-) TimerEvent: {}
+[5.150775] (-) TimerEvent: {}
+[5.252332] (-) TimerEvent: {}
+[5.353114] (-) TimerEvent: {}
+[5.454084] (-) TimerEvent: {}
+[5.554597] (-) TimerEvent: {}
+[5.655418] (-) TimerEvent: {}
+[5.756705] (-) TimerEvent: {}
+[5.810466] (ros2_control_demo_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[5.856889] (-) TimerEvent: {}
+[5.957464] (-) TimerEvent: {}
+[6.058026] (-) TimerEvent: {}
+[6.158614] (-) TimerEvent: {}
+[6.259210] (-) TimerEvent: {}
+[6.359793] (-) TimerEvent: {}
+[6.460437] (-) TimerEvent: {}
+[6.560989] (-) TimerEvent: {}
+[6.661621] (-) TimerEvent: {}
+[6.762507] (-) TimerEvent: {}
+[6.805383] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[6.862690] (-) TimerEvent: {}
+[6.963918] (-) TimerEvent: {}
+[7.064871] (-) TimerEvent: {}
+[7.166023] (-) TimerEvent: {}
+[7.266986] (-) TimerEvent: {}
+[7.367561] (-) TimerEvent: {}
+[7.468238] (-) TimerEvent: {}
+[7.568811] (-) TimerEvent: {}
+[7.608408] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[7.620672] (ros2_control_demo_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[7.633469] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[7.652029] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[7.669110] (-) TimerEvent: {}
+[7.712811] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[7.769687] (-) TimerEvent: {}
+[7.870269] (-) TimerEvent: {}
+[7.970861] (-) TimerEvent: {}
+[8.071407] (-) TimerEvent: {}
+[8.171976] (-) TimerEvent: {}
+[8.239375] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[8.255651] (ros2_control_demo_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[8.256324] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[8.257300] (ros2_control_demo_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[8.272176] (-) TimerEvent: {}
+[8.373416] (-) TimerEvent: {}
+[8.474428] (-) TimerEvent: {}
+[8.575661] (-) TimerEvent: {}
+[8.676818] (-) TimerEvent: {}
+[8.755425] (ros2_control_demo_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[8.777649] (-) TimerEvent: {}
+[8.879610] (-) TimerEvent: {}
+[8.980424] (-) TimerEvent: {}
+[9.081403] (-) TimerEvent: {}
+[9.182052] (-) TimerEvent: {}
+[9.284274] (-) TimerEvent: {}
+[9.331824] (ros2_control_demo_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[9.384472] (-) TimerEvent: {}
+[9.484950] (-) TimerEvent: {}
+[9.585792] (-) TimerEvent: {}
+[9.610439] (ros2_control_demo_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[9.686236] (-) TimerEvent: {}
+[9.787061] (-) TimerEvent: {}
+[9.887787] (-) TimerEvent: {}
+[9.988414] (-) TimerEvent: {}
+[10.089309] (-) TimerEvent: {}
+[10.146626] (ros2_control_demo_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[10.189796] (-) TimerEvent: {}
+[10.290458] (-) TimerEvent: {}
+[10.340569] (ros2_control_demo_description) StdoutLine: {'line': b'-- Generating done\n'}
+[10.361850] (ros2_control_demo_description) StdoutLine: {'line': b'-- Build files have been written to: /home/daemon888/test_ros2_ws/build/ros2_control_demo_description\n'}
+[10.370683] (ros2_control_demo_description) CommandEnded: {'returncode': 0}
+[10.371962] (ros2_control_demo_description) JobProgress: {'identifier': 'ros2_control_demo_description', 'progress': 'build'}
+[10.374662] (ros2_control_demo_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description', '--', '-j4', '-l4'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[10.390657] (-) TimerEvent: {}
+[10.468427] (ros2_control_demo_description) CommandEnded: {'returncode': 0}
+[10.486388] (ros2_control_demo_description) JobProgress: {'identifier': 'ros2_control_demo_description', 'progress': 'install'}
+[10.490819] (-) TimerEvent: {}
+[10.510532] (ros2_control_demo_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[10.530517] (ros2_control_demo_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.530880] (ros2_control_demo_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[10.547597] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/urdf/rrbot.materials.xacro\n'}
+[10.548149] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/urdf/rrbot_description.urdf.xacro\n'}
+[10.549892] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/rviz/rrbot.rviz\n'}
+[10.551099] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/urdf/diffbot.materials.xacro\n'}
+[10.551760] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/urdf/diffbot_description.urdf.xacro\n'}
+[10.553068] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/rviz/diffbot.rviz\n'}
+[10.553525] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/rviz/diffbot_view.rviz\n'}
+[10.555056] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/urdf/carlikebot.materials.xacro\n'}
+[10.555713] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/urdf/carlikebot_description.urdf.xacro\n'}
+[10.556923] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/rviz/carlikebot.rviz\n'}
+[10.557389] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/rviz/carlikebot_view.rviz\n'}
+[10.562837] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r3bot/urdf/threedofbot_description.urdf.xacro\n'}
+[10.576528] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_0.stl\n'}
+[10.577067] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_1.stl\n'}
+[10.577824] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_2.stl\n'}
+[10.578449] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_3.stl\n'}
+[10.584961] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_4.stl\n'}
+[10.585636] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_5.stl\n'}
+[10.586322] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_6.stl\n'}
+[10.586978] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_0.dae\n'}
+[10.587849] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_1.dae\n'}
+[10.588696] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_2.dae\n'}
+[10.589414] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_3.dae\n'}
+[10.590125] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_4.dae\n'}
+[10.590875] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_5.dae\n'}
+[10.591080] (-) TimerEvent: {}
+[10.591586] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_6.dae\n'}
+[10.593576] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/srdf/r6bot.srdf\n'}
+[10.595291] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/urdf/inc/create_link.xacro\n'}
+[10.595948] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/urdf/r6bot_description.urdf.xacro\n'}
+[10.597728] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/rviz/view_robot.rviz\n'}
+[10.598233] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/package_run_dependencies/ros2_control_demo_description\n'}
+[10.599297] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/parent_prefix_path/ros2_control_demo_description\n'}
+[10.600044] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/ament_prefix_path.sh\n'}
+[10.600881] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/ament_prefix_path.dsv\n'}
+[10.601684] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/path.sh\n'}
+[10.602489] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/path.dsv\n'}
+[10.603224] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.bash\n'}
+[10.603971] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.sh\n'}
+[10.604805] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.zsh\n'}
+[10.605785] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.dsv\n'}
+[10.606000] (ros2_control_demo_description) StdoutLine: {'line': b'-- Symlinking: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.dsv\n'}
+[10.671586] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/packages/ros2_control_demo_description\n'}
+[10.678840] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/cmake/ros2_control_demo_descriptionConfig.cmake\n'}
+[10.679425] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/cmake/ros2_control_demo_descriptionConfig-version.cmake\n'}
+[10.680382] (ros2_control_demo_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/test_ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.xml\n'}
+[10.684878] (ros2_control_demo_description) CommandEnded: {'returncode': 0}
+[10.691489] (-) TimerEvent: {}
+[10.792172] (-) TimerEvent: {}
+[10.893353] (-) TimerEvent: {}
+[10.913993] (ros2_control_demo_description) JobEnded: {'identifier': 'ros2_control_demo_description', 'rc': 0}
+[10.915604] (ros2_control_demo_example_2) JobStarted: {'identifier': 'ros2_control_demo_example_2'}
+[10.993569] (-) TimerEvent: {}
+[11.014850] (ros2_control_demo_example_2) JobProgress: {'identifier': 'ros2_control_demo_example_2', 'progress': 'cmake'}
+[11.045339] (ros2_control_demo_example_2) Command: {'cmd': ['/usr/bin/cmake', '/home/daemon888/test_ros2_ws/src/example_2', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/daemon888/test_ros2_ws/install/ros2_control_demo_example_2'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[11.093801] (-) TimerEvent: {}
+[11.194490] (-) TimerEvent: {}
+[11.295231] (-) TimerEvent: {}
+[11.395816] (-) TimerEvent: {}
+[11.496528] (-) TimerEvent: {}
+[11.532453] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[11.596708] (-) TimerEvent: {}
+[11.697252] (-) TimerEvent: {}
+[11.797867] (-) TimerEvent: {}
+[11.898426] (-) TimerEvent: {}
+[11.998991] (-) TimerEvent: {}
+[12.099564] (-) TimerEvent: {}
+[12.200176] (-) TimerEvent: {}
+[12.300764] (-) TimerEvent: {}
+[12.401395] (-) TimerEvent: {}
+[12.421913] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[12.504338] (-) TimerEvent: {}
+[12.604917] (-) TimerEvent: {}
+[12.705624] (-) TimerEvent: {}
+[12.788548] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[12.804540] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[12.805099] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[12.805521] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[12.805736] (-) TimerEvent: {}
+[12.860375] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[12.905955] (-) TimerEvent: {}
+[13.006617] (-) TimerEvent: {}
+[13.107246] (-) TimerEvent: {}
+[13.207728] (-) TimerEvent: {}
+[13.220521] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[13.307896] (-) TimerEvent: {}
+[13.408529] (-) TimerEvent: {}
+[13.412501] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[13.509260] (-) TimerEvent: {}
+[13.530974] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found hardware_interface: 2.51.0 (/opt/ros/humble/share/hardware_interface/cmake)\n'}
+[13.609478] (-) TimerEvent: {}
+[13.710129] (-) TimerEvent: {}
+[13.810725] (-) TimerEvent: {}
+[13.911338] (-) TimerEvent: {}
+[14.012158] (-) TimerEvent: {}
+[14.112949] (-) TimerEvent: {}
+[14.214027] (-) TimerEvent: {}
+[14.315685] (-) TimerEvent: {}
+[14.416960] (-) TimerEvent: {}
+[14.494509] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[14.517395] (-) TimerEvent: {}
+[14.559826] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[14.617581] (-) TimerEvent: {}
+[14.628065] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[14.717950] (-) TimerEvent: {}
+[14.818927] (-) TimerEvent: {}
+[14.849035] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[14.919179] (-) TimerEvent: {}
+[14.980552] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[15.019474] (-) TimerEvent: {}
+[15.120463] (-) TimerEvent: {}
+[15.221046] (-) TimerEvent: {}
+[15.321967] (-) TimerEvent: {}
+[15.423203] (-) TimerEvent: {}
+[15.524287] (-) TimerEvent: {}
+[15.625340] (-) TimerEvent: {}
+[15.726740] (-) TimerEvent: {}
+[15.828408] (-) TimerEvent: {}
+[15.929580] (-) TimerEvent: {}
+[16.030676] (-) TimerEvent: {}
+[16.131649] (-) TimerEvent: {}
+[16.232323] (-) TimerEvent: {}
+[16.333099] (-) TimerEvent: {}
+[16.434229] (-) TimerEvent: {}
+[16.535255] (-) TimerEvent: {}
+[16.636555] (-) TimerEvent: {}
+[16.737160] (-) TimerEvent: {}
+[16.837679] (-) TimerEvent: {}
+[16.938302] (-) TimerEvent: {}
+[17.038940] (-) TimerEvent: {}
+[17.139550] (-) TimerEvent: {}
+[17.240355] (-) TimerEvent: {}
+[17.342084] (-) TimerEvent: {}
+[17.443398] (-) TimerEvent: {}
+[17.544033] (-) TimerEvent: {}
+[17.644653] (-) TimerEvent: {}
+[17.745297] (-) TimerEvent: {}
+[17.845911] (-) TimerEvent: {}
+[17.946524] (-) TimerEvent: {}
+[18.047113] (-) TimerEvent: {}
+[18.147733] (-) TimerEvent: {}
+[18.248411] (-) TimerEvent: {}
+[18.349026] (-) TimerEvent: {}
+[18.449658] (-) TimerEvent: {}
+[18.550233] (-) TimerEvent: {}
+[18.650820] (-) TimerEvent: {}
+[18.751392] (-) TimerEvent: {}
+[18.852008] (-) TimerEvent: {}
+[18.952616] (-) TimerEvent: {}
+[19.053194] (-) TimerEvent: {}
+[19.153734] (-) TimerEvent: {}
+[19.254287] (-) TimerEvent: {}
+[19.354867] (-) TimerEvent: {}
+[19.455527] (-) TimerEvent: {}
+[19.556362] (-) TimerEvent: {}
+[19.657246] (-) TimerEvent: {}
+[19.758255] (-) TimerEvent: {}
+[19.859070] (-) TimerEvent: {}
+[19.959668] (-) TimerEvent: {}
+[20.060264] (-) TimerEvent: {}
+[20.160927] (-) TimerEvent: {}
+[20.261578] (-) TimerEvent: {}
+[20.362254] (-) TimerEvent: {}
+[20.462973] (-) TimerEvent: {}
+[20.563603] (-) TimerEvent: {}
+[20.664234] (-) TimerEvent: {}
+[20.764899] (-) TimerEvent: {}
+[20.865578] (-) TimerEvent: {}
+[20.966494] (-) TimerEvent: {}
+[21.067125] (-) TimerEvent: {}
+[21.167907] (-) TimerEvent: {}
+[21.268563] (-) TimerEvent: {}
+[21.369699] (-) TimerEvent: {}
+[21.470369] (-) TimerEvent: {}
+[21.571821] (-) TimerEvent: {}
+[21.609806] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[21.655862] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[21.672048] (-) TimerEvent: {}
+[21.773301] (-) TimerEvent: {}
+[21.873938] (-) TimerEvent: {}
+[21.903954] (ros2_control_demo_example_2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[21.974084] (-) TimerEvent: {}
+[22.074631] (-) TimerEvent: {}
+[22.080480] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Looking for C++ include pthread.h\n'}
+[22.175245] (-) TimerEvent: {}
+[22.275842] (-) TimerEvent: {}
+[22.376497] (-) TimerEvent: {}
+[22.477118] (-) TimerEvent: {}
+[22.577719] (-) TimerEvent: {}
+[22.678304] (-) TimerEvent: {}
+[22.780481] (-) TimerEvent: {}
+[22.874213] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Looking for C++ include pthread.h - found\n'}
+[22.874956] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[22.880631] (-) TimerEvent: {}
+[22.981222] (-) TimerEvent: {}
+[23.081839] (-) TimerEvent: {}
+[23.182466] (-) TimerEvent: {}
+[23.283039] (-) TimerEvent: {}
+[23.383601] (-) TimerEvent: {}
+[23.479735] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[23.480137] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[23.483740] (-) TimerEvent: {}
+[23.584186] (-) TimerEvent: {}
+[23.684756] (-) TimerEvent: {}
+[23.785339] (-) TimerEvent: {}
+[23.819093] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Found ament_cmake_pytest: 1.3.12 (/opt/ros/humble/share/ament_cmake_pytest/cmake)\n'}
+[23.885480] (-) TimerEvent: {}
+[23.985992] (-) TimerEvent: {}
+[24.086691] (-) TimerEvent: {}
+[24.187259] (-) TimerEvent: {}
+[24.287813] (-) TimerEvent: {}
+[24.388856] (-) TimerEvent: {}
+[24.489340] (-) TimerEvent: {}
+[24.589891] (-) TimerEvent: {}
+[24.690514] (-) TimerEvent: {}
+[24.791386] (-) TimerEvent: {}
+[24.892197] (-) TimerEvent: {}
+[24.992873] (-) TimerEvent: {}
+[25.093438] (-) TimerEvent: {}
+[25.194019] (-) TimerEvent: {}
+[25.294645] (-) TimerEvent: {}
+[25.395250] (-) TimerEvent: {}
+[25.495836] (-) TimerEvent: {}
+[25.596556] (-) TimerEvent: {}
+[25.697085] (-) TimerEvent: {}
+[25.797699] (-) TimerEvent: {}
+[25.898464] (-) TimerEvent: {}
+[25.999303] (-) TimerEvent: {}
+[26.099910] (-) TimerEvent: {}
+[26.200508] (-) TimerEvent: {}
+[26.301128] (-) TimerEvent: {}
+[26.401600] (-) TimerEvent: {}
+[26.502230] (-) TimerEvent: {}
+[26.602916] (-) TimerEvent: {}
+[26.703573] (-) TimerEvent: {}
+[26.804340] (-) TimerEvent: {}
+[26.905045] (-) TimerEvent: {}
+[27.005697] (-) TimerEvent: {}
+[27.106325] (-) TimerEvent: {}
+[27.207099] (-) TimerEvent: {}
+[27.307823] (-) TimerEvent: {}
+[27.408490] (-) TimerEvent: {}
+[27.509069] (-) TimerEvent: {}
+[27.609608] (-) TimerEvent: {}
+[27.710283] (-) TimerEvent: {}
+[27.810954] (-) TimerEvent: {}
+[27.911676] (-) TimerEvent: {}
+[28.012404] (-) TimerEvent: {}
+[28.113384] (-) TimerEvent: {}
+[28.174310] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Configuring done\n'}
+[28.213509] (-) TimerEvent: {}
+[28.314140] (-) TimerEvent: {}
+[28.415265] (-) TimerEvent: {}
+[28.515963] (-) TimerEvent: {}
+[28.616631] (-) TimerEvent: {}
+[28.717392] (-) TimerEvent: {}
+[28.818414] (-) TimerEvent: {}
+[28.919046] (-) TimerEvent: {}
+[28.953021] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Generating done\n'}
+[28.996579] (ros2_control_demo_example_2) StdoutLine: {'line': b'-- Build files have been written to: /home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2\n'}
+[29.015704] (ros2_control_demo_example_2) CommandEnded: {'returncode': 0}
+[29.017348] (ros2_control_demo_example_2) JobProgress: {'identifier': 'ros2_control_demo_example_2', 'progress': 'build'}
+[29.019136] (ros2_control_demo_example_2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2', '--', '-j4', '-l4'], 'cwd': '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/584_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', '01f82b08-d312-46ee-b5ff-2cb97cc46385'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/test_ros2_ws/build/ros2_control_demo_example_2'), ('TURTLEBOT3_MODEL', 'waffle'), ('GAZEBO_PLUGIN_PATH', ':/opt/ros/humble/lib'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/test_ros2_ws/install/ros2_control_demo_description:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[29.020468] (-) TimerEvent: {}
+[29.124265] (-) TimerEvent: {}
+[29.157114] (ros2_control_demo_example_2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_control_demo_example_2\x1b[0m\n'}
+[29.208937] (ros2_control_demo_example_2) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ros2_control_demo_example_2.dir/hardware/diffbot_system.cpp.o\x1b[0m\n'}
+[29.224457] (-) TimerEvent: {}
+[29.328250] (-) TimerEvent: {}
+[29.429030] (-) TimerEvent: {}
+[29.529758] (-) TimerEvent: {}
+[29.630487] (-) TimerEvent: {}
+[29.731320] (-) TimerEvent: {}
+[29.833254] (-) TimerEvent: {}
+[29.934379] (-) TimerEvent: {}
+[30.035364] (-) TimerEvent: {}
+[30.136038] (-) TimerEvent: {}
+[30.236699] (-) TimerEvent: {}
+[30.337511] (-) TimerEvent: {}
+[30.438275] (-) TimerEvent: {}
+[30.539065] (-) TimerEvent: {}
+[30.640451] (-) TimerEvent: {}
+[30.741236] (-) TimerEvent: {}
+[30.842640] (-) TimerEvent: {}
+[30.943621] (-) TimerEvent: {}
+[31.044513] (-) TimerEvent: {}
+[31.145627] (-) TimerEvent: {}
+[31.246577] (-) TimerEvent: {}
+[31.347451] (-) TimerEvent: {}
+[31.448210] (-) TimerEvent: {}
+[31.549333] (-) TimerEvent: {}
+[31.650015] (-) TimerEvent: {}
+[31.750720] (-) TimerEvent: {}
+[31.851412] (-) TimerEvent: {}
+[31.952141] (-) TimerEvent: {}
+[32.052855] (-) TimerEvent: {}
+[32.153917] (-) TimerEvent: {}
+[32.255134] (-) TimerEvent: {}
+[32.355805] (-) TimerEvent: {}
+[32.457174] (-) TimerEvent: {}
+[32.557882] (-) TimerEvent: {}
+[32.658684] (-) TimerEvent: {}
+[32.759345] (-) TimerEvent: {}
+[32.859982] (-) TimerEvent: {}
+[32.960659] (-) TimerEvent: {}
+[33.061386] (-) TimerEvent: {}
+[33.162619] (-) TimerEvent: {}
+[33.263335] (-) TimerEvent: {}
+[33.364081] (-) TimerEvent: {}
+[33.464964] (-) TimerEvent: {}
+[33.565577] (-) TimerEvent: {}
+[33.666444] (-) TimerEvent: {}
+[33.767149] (-) TimerEvent: {}
+[33.867743] (-) TimerEvent: {}
+[33.968882] (-) TimerEvent: {}
+[34.069409] (-) TimerEvent: {}
+[34.169974] (-) TimerEvent: {}
+[34.270743] (-) TimerEvent: {}
+[34.371343] (-) TimerEvent: {}
+[34.471905] (-) TimerEvent: {}
+[34.572603] (-) TimerEvent: {}
+[34.673211] (-) TimerEvent: {}
+[34.773784] (-) TimerEvent: {}
+[34.874386] (-) TimerEvent: {}
+[34.974985] (-) TimerEvent: {}
+[35.075590] (-) TimerEvent: {}
+[35.176232] (-) TimerEvent: {}
+[35.276832] (-) TimerEvent: {}
+[35.377364] (-) TimerEvent: {}
+[35.477949] (-) TimerEvent: {}
+[35.578531] (-) TimerEvent: {}
+[35.679108] (-) TimerEvent: {}
+[35.779662] (-) TimerEvent: {}
+[35.880332] (-) TimerEvent: {}
+[35.981350] (-) TimerEvent: {}
+[36.081967] (-) TimerEvent: {}
+[36.182527] (-) TimerEvent: {}
+[36.283147] (-) TimerEvent: {}
+[36.383685] (-) TimerEvent: {}
+[36.484285] (-) TimerEvent: {}
+[36.584881] (-) TimerEvent: {}
+[36.685432] (-) TimerEvent: {}
+[36.786045] (-) TimerEvent: {}
+[36.886641] (-) TimerEvent: {}
+[36.987243] (-) TimerEvent: {}
+[37.087857] (-) TimerEvent: {}
+[37.188494] (-) TimerEvent: {}
+[37.289098] (-) TimerEvent: {}
+[37.389658] (-) TimerEvent: {}
+[37.490250] (-) TimerEvent: {}
+[37.590832] (-) TimerEvent: {}
+[37.691446] (-) TimerEvent: {}
+[37.792000] (-) TimerEvent: {}
+[37.892619] (-) TimerEvent: {}
+[37.993219] (-) TimerEvent: {}
+[38.093798] (-) TimerEvent: {}
+[38.194434] (-) TimerEvent: {}
+[38.295049] (-) TimerEvent: {}
+[38.395646] (-) TimerEvent: {}
+[38.496249] (-) TimerEvent: {}
+[38.596847] (-) TimerEvent: {}
+[38.697457] (-) TimerEvent: {}
+[38.798046] (-) TimerEvent: {}
+[38.898629] (-) TimerEvent: {}
+[38.999194] (-) TimerEvent: {}
+[39.099800] (-) TimerEvent: {}
+[39.200423] (-) TimerEvent: {}
+[39.300999] (-) TimerEvent: {}
+[39.401569] (-) TimerEvent: {}
+[39.502185] (-) TimerEvent: {}
+[39.602753] (-) TimerEvent: {}
+[39.703322] (-) TimerEvent: {}
+[39.803889] (-) TimerEvent: {}
+[39.904502] (-) TimerEvent: {}
+[40.005017] (-) TimerEvent: {}
+[40.105656] (-) TimerEvent: {}
+[40.206266] (-) TimerEvent: {}
+[40.306844] (-) TimerEvent: {}
+[40.407500] (-) TimerEvent: {}
+[40.508081] (-) TimerEvent: {}
+[40.608759] (-) TimerEvent: {}
+[40.709369] (-) TimerEvent: {}
+[40.809958] (-) TimerEvent: {}
+[40.910561] (-) TimerEvent: {}
+[41.011286] (-) TimerEvent: {}
+[41.111843] (-) TimerEvent: {}
+[41.205870] (ros2_control_demo_example_2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/daemon888/test_ros2_ws/src/example_2/hardware/diffbot_system.cpp:29:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected constructor, destructor, or type conversion before \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[41.206291] (ros2_control_demo_example_2) StderrLine: {'line': b'   29 | rclcpp::get_logger\x1b[01;31m\x1b[K(\x1b[m\x1b[K"DiffBotSystemHardware")\n'}
+[41.206477] (ros2_control_demo_example_2) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[41.212047] (-) TimerEvent: {}
+[41.312653] (-) TimerEvent: {}
+[41.413735] (-) TimerEvent: {}
+[41.514681] (-) TimerEvent: {}
+[41.615254] (-) TimerEvent: {}
+[41.716328] (-) TimerEvent: {}
+[41.817530] (-) TimerEvent: {}
+[41.918762] (-) TimerEvent: {}
+[42.020016] (-) TimerEvent: {}
+[42.121549] (-) TimerEvent: {}
+[42.222129] (-) TimerEvent: {}
+[42.322733] (-) TimerEvent: {}
+[42.423298] (-) TimerEvent: {}
+[42.523884] (-) TimerEvent: {}
+[42.624521] (-) TimerEvent: {}
+[42.725105] (-) TimerEvent: {}
+[42.825722] (-) TimerEvent: {}
+[42.926320] (-) TimerEvent: {}
+[43.026886] (-) TimerEvent: {}
+[43.127747] (-) TimerEvent: {}
+[43.229183] (-) TimerEvent: {}
+[43.330161] (-) TimerEvent: {}
+[43.430937] (-) TimerEvent: {}
+[43.531751] (-) TimerEvent: {}
+[43.633568] (-) TimerEvent: {}
+[43.660651] (ros2_control_demo_example_2) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ros2_control_demo_example_2.dir/build.make:76: CMakeFiles/ros2_control_demo_example_2.dir/hardware/diffbot_system.cpp.o] Error 1\n'}
+[43.664697] (ros2_control_demo_example_2) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ros2_control_demo_example_2.dir/all] Error 2\n'}
+[43.666475] (ros2_control_demo_example_2) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[43.676618] (ros2_control_demo_example_2) CommandEnded: {'returncode': 2}
+[43.734067] (-) TimerEvent: {}
+[43.834966] (-) TimerEvent: {}
+[43.936361] (-) TimerEvent: {}
+[44.037206] (-) TimerEvent: {}
+[44.138466] (-) TimerEvent: {}
+[44.239666] (-) TimerEvent: {}
+[44.495639] (-) TimerEvent: {}
+[44.598047] (-) TimerEvent: {}
+[45.091833] (-) TimerEvent: {}
+[45.320602] (-) TimerEvent: {}
+[45.422011] (-) TimerEvent: {}
+[45.523044] (-) TimerEvent: {}
+[45.623840] (-) TimerEvent: {}
+[45.725380] (-) TimerEvent: {}
+[45.826163] (-) TimerEvent: {}
+[45.927397] (-) TimerEvent: {}
+[46.028651] (-) TimerEvent: {}
+[46.129251] (-) TimerEvent: {}
+[46.172925] (ros2_control_demo_example_2) JobEnded: {'identifier': 'ros2_control_demo_example_2', 'rc': 2}
+[46.184307] (-) EventReactorShutdown: {}
